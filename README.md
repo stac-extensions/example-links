@@ -7,6 +7,9 @@
 - **Extension [Maturity Classification](https://github.com/radiantearth/stac-spec/tree/master/extensions/README.md#extension-maturity):** Deprecated
 - **Owner**: @m-mohr
 
+> [!CAUTION]
+> This extension has been deprecated in favor of the [Application Extension](https://github.com/stac-extensions/application).
+
 This document explains the Example Links Extension to the
 [SpatioTemporal Asset Catalog](https://github.com/radiantearth/stac-spec) (STAC) specification.
 It allows to add example links in a well-specified manner so that e.g. code snippets can be shown with code highlighting.
