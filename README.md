@@ -4,7 +4,7 @@
 - **Identifier:** <https://stac-extensions.github.io/example-links/v0.0.1/schema.json>
 - **Field Name Prefix:** example
 - **Scope:** Item, Catalog, Collection
-- **Extension [Maturity Classification](https://github.com/radiantearth/stac-spec/tree/master/extensions/README.md#extension-maturity):** Proposal
+- **Extension [Maturity Classification](https://github.com/radiantearth/stac-spec/tree/master/extensions/README.md#extension-maturity):** Deprecated
 - **Owner**: @m-mohr
 
 This document explains the Example Links Extension to the
